@@ -1,0 +1,102 @@
+[
+  {
+    "name": "csrftoken",
+    "value": "pHlmQYQcwiqAM4YiflmlHM",
+    "domain": ".instagram.com",
+    "path": "/",
+    "expires": 1801917840.893418,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "datr",
+    "value": "dr1XaWtZNH4mB-DATKHpQLIO",
+    "domain": ".instagram.com",
+    "path": "/",
+    "expires": 1801917814.772683,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ig_did",
+    "value": "4F2BB6A9-3AD3-44B3-B7A6-3CE0B57783E8",
+    "domain": ".instagram.com",
+    "path": "/",
+    "expires": 1798893837.257501,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "wd",
+    "value": "1366x768",
+    "domain": ".instagram.com",
+    "path": "/",
+    "expires": 1767962638,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "dpr",
+    "value": "1.0000000149011612",
+    "domain": ".instagram.com",
+    "path": "/",
+    "expires": 1767962638,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "mid",
+    "value": "aVe9dwALAAH1fwXMQIXk5VyWvt_9",
+    "domain": ".instagram.com",
+    "path": "/",
+    "expires": 1801917816.25226,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "ig_nrcb",
+    "value": "1",
+    "domain": ".instagram.com",
+    "path": "/",
+    "expires": 1798893816.252412,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "sessionid",
+    "value": "76696411209%3AcuPIwdBKOEKh0y%3A16%3AAYicCFh5suAHWMpdHwAX1Yamp2IwSdoxzKzGyRBe-g",
+    "domain": ".instagram.com",
+    "path": "/",
+    "expires": 1798893837.256837,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ds_user_id",
+    "value": "76696411209",
+    "domain": ".instagram.com",
+    "path": "/",
+    "expires": 1775133840.893716,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "rur",
+    "value": "\"EAG\\05476696411209\\0541798893840:01feeaea05fea897ce5e2b581e57adf1878b54d450c379293dd8581ae47277beea176a84\"",
+    "domain": ".instagram.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  }
+]
