@@ -14,7 +14,7 @@ const app = express();
 /* ✅ Enable CORS */
 app.use(
   cors({
-    origin: "http://localhost:3000",
+    origin: "http://88.222.241.89:3000/",
     credentials: true,
   }),
 );
