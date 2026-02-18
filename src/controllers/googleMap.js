@@ -1,4 +1,4 @@
-import GoogleMapJob from "../models/googleMapJob.js";
+import GoogleMapJob from "../models/GoogleMapJob.js";
 import Lead from "../models/Lead.js";
 import { getLeadsByJobId, visitGoogleMaps } from "../services/googleMap.js";
 

@@ -54,4 +54,8 @@ const googleMapJobSchema = new mongoose.Schema(
   { timestamps: true }
 );
 
-export default mongoose.model("GoogleMapJob", googleMapJobSchema);
+const GoogleMapJob =
+  mongoose.models.GoogleMapJob ||
+  mongoose.model("GoogleMapJob", googleMapJobSchema);
+
+export default GoogleMapJob;

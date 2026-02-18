@@ -1,6 +1,6 @@
 import { launchBrowser, newBrowserContext } from "../core/browser.js";
 import { randomDelay } from "../utils/delay.js";
-import GoogleMapJob from "../models/googleMapJob.js";
+import GoogleMapJob from "../models/GoogleMapJob.js"
 import Lead from "../models/Lead.js";
 
 export async function bvisitGoogleMaps({ url, userId, jobId, maxResults = 10 }) {
